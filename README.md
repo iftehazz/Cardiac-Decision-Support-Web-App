@@ -1,0 +1,1 @@
+This project utilizes the HL7 FHIR dataset and ARIMA model for forecasting, providing healthcare professionals with a user-friendly platform to make quicker and more informed decisions. This project aims to enhance clinical decision-making by integrating key cardiac metrics, revealing meaningful patterns, and anticipating future health threats.
